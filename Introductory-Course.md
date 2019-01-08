@@ -12,7 +12,7 @@ REMINDER: Whenever you've learned something, please write the documentation righ
 * [[MMIO]]: Memory-mapped Input Output. See [[BAR]].
 * [[Channel]]: Channels receive commands from the users and executes them.
 * [[Virtual Memory|VirtualMemory]]: Provides a personal address space for every channel.
-* [[Nvidia Codenames|Nvidia_Codenames]]: Tells you about nvidia's way to name chipsets
+* [Nvidia Codenames](https://nouveau.freedesktop.org/wiki/CodeNames/): Tells you about nvidia's way to name chipsets
 * [[FUC|fuc]]: A microcode language that is being used almost everywhere on nvc0.
 * The (almighty) blob: The proprietary nvidia driver
 
