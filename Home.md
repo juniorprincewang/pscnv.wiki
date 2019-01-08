@@ -1,1 +1,1 @@
-Welcome to the pscnv wiki!
+Welcome
