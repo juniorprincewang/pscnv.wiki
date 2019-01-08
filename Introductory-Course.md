@@ -14,11 +14,11 @@ REMINDER: Whenever you've learned something, please write the documentation righ
 * [[Virtual Memory|VirtualMemory]]: Provides a personal address space for every channel.
 * [Nvidia Codenames](https://nouveau.freedesktop.org/wiki/CodeNames/): Tells you about nvidia's way to name chipsets
 * [[FUC|fuc]]: A microcode language that is being used almost everywhere on nvc0.
-* The (almighty) blob: The proprietary nvidia driver
+* The blob: The proprietary nvidia driver  
 
-## Engines
+## Engines  
 
-NVidia cards are split in several engines that are doing dedicated things.
+NVidia cards are split in several engines that are doing dedicated things.  
 
 Here is the list of the different engines of the nvidia cards:
 
