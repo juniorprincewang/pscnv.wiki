@@ -19,7 +19,7 @@ pscnv is a fork of the nouveau kernel driver that uses a custom memory manager i
 
 See [[TODO]] for more details.
 
-h2. How to get involved?
+## How to get involved?
 
 First, please join us at #pathscale, on [[freenode|http://webchat.freenode.net/]](IRC).
 
@@ -30,7 +30,3 @@ We have a wiki page targeted to you, please have a look at it: [[TODO for Newcom
 If you are a developer, you can also have a look at the [[Introductory Course|Introductorycourse]] and then start hacking the non-implemented parts. 
 
 If you want something bigger than what is proposed on the [[TODO for Newcomers|TODO-for-newcomers]], you can have a look to our [[TODO]] and decide what task you want to tackle.
-
-h2. Contact us
-
-See [[ContactUs]].
