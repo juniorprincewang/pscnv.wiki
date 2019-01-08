@@ -32,7 +32,7 @@ Here is the list of the different engines of the nvidia cards:
 ## Tools
 See the dedicated [[Tools for the Reverser|RE_Tools]] page.
 
-## Power Management
+## Power Management  
 See the dedicated [[Power Management|Power-Management]] page.
 
 ## Getting started
