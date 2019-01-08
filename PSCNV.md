@@ -1,3 +1,7 @@
+# PSCNV
+
+pscnv is a fork of the nouveau kernel driver that uses a custom memory manager instead of TTM.  
+
 ## Why
 + Nouveau+ttm offers no security or memory protection of any kind: user programs can overwrite each others’ GPU memory freely
 + With ttm, buffer objects can move in memory at any time. This makes implementing OpenCL, CUDA, or any other API with GPU-side pointers impossible.  
